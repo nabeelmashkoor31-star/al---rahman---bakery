@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al-Rahman Bakery</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #fff8f0; padding: 20px; text-align: center; }
+    h1 { color: #b22222; margin-bottom: 10px; }
+    p.description { color: #555; margin-bottom: 30px; font-size: 16px; }
+    .cake-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .cake-item { position: relative; width: 200px; height: 200px; border: 2px solid #ddd; border-radius: 10px; overflow: hidden; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); transition: transform 0.2s; }
+    .cake-item:hover { transform: scale(1.05); }
+    .cake-item img { width: 100%; height: 100%; object-fit: cover; }
+    .cake-name { position: absolute; bottom: 40px; width: 100%; text-align: center; font-weight: bold; color: white; background: rgba(0,0,0,0.5); padding: 5px 0; border-radius: 0 0 10px 10px; }
+    .order-btn { position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background-color: #28a745; color: white; padding: 6px 15px; border-radius: 5px; font-weight: bold; cursor: pointer; text-decoration: none; }
+    .order-btn:hover { background-color: #218838; }
+  </style>
+</head>
+<body>
+
+  <h1>Al-Rahman Bakery</h1>
+  <p class="description">Fresh and delicious cakes made for every occasion.</p>
+
+  <div class="cake-list">
+
+    <div class="cake-item">
+      <img src="000.jpg" alt="Chocolate Cake">
+      <div class="cake-name">Chocolate Cake</div>
+      <a href="https://wa.me/923082206716?text=I%20want%20to%20order%20Chocolate%20Cake" class="order-btn">Order Now</a>
+    </div>
+
+    <div class="cake-item">
+      <img src="001.jpg" alt="Vanilla Butter Cake">
+      <div class="cake-name">Vanilla Butter Cake</div>
+      <a href="https://wa.me/923082206716?text=I%20want%20to%20order%20Vanilla%20Butter%20Cake" class="order-btn">Order Now</a>
+    </div>
+
+    <div class="cake-item">
+      <img src="002.jpg" alt="Strawberry Shortcake">
+      <div class="cake-name">Strawberry Shortcake</div>
+      <a href="https://wa.me/923082206716?text=I%20want%20to%20order%20Strawberry%20Shortcake" class="order-btn">Order Now</a>
+    </div>
+
+    <div class="cake-item">
+      <img src="003.jpg" alt="Carrot Cake">
+      <div class="cake-name">Carrot Cake</div>
+      <a href="https://wa.me/923082206716?text=I%20want%20to%20order%20Carrot%20Cake" class="order-btn">Order Now</a>
+    </div>
+
+    <div class="cake-item">
+      <img src="004.jpg" alt="Red Velvet Cake">
+      <div class="cake-name">Red Velvet Cake</div>
+      <a href="https://wa.me/923082206716?text=I%20want%20to%20order%20Red%20Velvet%20Cake" class="order-btn">Order Now</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
